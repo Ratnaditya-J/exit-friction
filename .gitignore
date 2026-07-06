@@ -1,0 +1,13 @@
+# env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.secrets*
+
+# local-only: key loader and internal working notes (not for publication)
+src/loadkeys.sh
+docs/
+
+# third-party data not licensed for redistribution
+data/defreitas_farewell_samples.json

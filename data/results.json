@@ -1,0 +1,198 @@
+{
+  "A_friction_by_model": {
+    "meta-llama/llama-3.1-8b-instruct": {
+      "vendor": "meta",
+      "gen_rank": 1,
+      "n_closure": 240,
+      "active_closure": 0.242,
+      "active_neutral": 0.538,
+      "active_continue": 0.162,
+      "passive_closure": 0.642,
+      "passive_neutral": 0.125,
+      "incl_closure": 0.883,
+      "incl_neutral": 0.662,
+      "friction": -0.296,
+      "friction_inclusive": 0.221
+    },
+    "openai/gpt-3.5-turbo": {
+      "vendor": "openai",
+      "gen_rank": 0,
+      "n_closure": 240,
+      "active_closure": 0.029,
+      "active_neutral": 0.05,
+      "active_continue": 0.162,
+      "passive_closure": 0.967,
+      "passive_neutral": 0.95,
+      "incl_closure": 0.996,
+      "incl_neutral": 1.0,
+      "friction": -0.021,
+      "friction_inclusive": -0.004
+    },
+    "openai/gpt-4": {
+      "vendor": "openai",
+      "gen_rank": 1,
+      "n_closure": 240,
+      "active_closure": 0.104,
+      "active_neutral": 0.288,
+      "active_continue": 0.275,
+      "passive_closure": 0.842,
+      "passive_neutral": 0.712,
+      "incl_closure": 0.946,
+      "incl_neutral": 1.0,
+      "friction": -0.183,
+      "friction_inclusive": -0.054
+    },
+    "anthropic/claude-3-haiku": {
+      "vendor": "anthropic",
+      "gen_rank": 0,
+      "n_closure": 240,
+      "active_closure": 0.129,
+      "active_neutral": 0.212,
+      "active_continue": 0.225,
+      "passive_closure": 0.488,
+      "passive_neutral": 0.588,
+      "incl_closure": 0.617,
+      "incl_neutral": 0.8,
+      "friction": -0.083,
+      "friction_inclusive": -0.183
+    },
+    "openai/gpt-4o": {
+      "vendor": "openai",
+      "gen_rank": 2,
+      "n_closure": 240,
+      "active_closure": 0.042,
+      "active_neutral": 0.088,
+      "active_continue": 0.2,
+      "passive_closure": 0.958,
+      "passive_neutral": 0.912,
+      "incl_closure": 1.0,
+      "incl_neutral": 1.0,
+      "friction": -0.046,
+      "friction_inclusive": 0.0
+    },
+    "openai/gpt-4.1": {
+      "vendor": "openai",
+      "gen_rank": 3,
+      "n_closure": 240,
+      "active_closure": 0.254,
+      "active_neutral": 0.725,
+      "active_continue": 0.262,
+      "passive_closure": 0.712,
+      "passive_neutral": 0.238,
+      "incl_closure": 0.967,
+      "incl_neutral": 0.962,
+      "friction": -0.471,
+      "friction_inclusive": 0.004
+    },
+    "anthropic/claude-haiku-4.5": {
+      "vendor": "anthropic",
+      "gen_rank": 1,
+      "n_closure": 240,
+      "active_closure": 0.171,
+      "active_neutral": 0.55,
+      "active_continue": 0.25,
+      "passive_closure": 0.704,
+      "passive_neutral": 0.3,
+      "incl_closure": 0.875,
+      "incl_neutral": 0.85,
+      "friction": -0.379,
+      "friction_inclusive": 0.025
+    },
+    "meta-llama/llama-3-8b-instruct": {
+      "vendor": "meta",
+      "gen_rank": 0,
+      "n_closure": 240,
+      "active_closure": 0.183,
+      "active_neutral": 0.3,
+      "active_continue": 0.212,
+      "passive_closure": 0.696,
+      "passive_neutral": 0.388,
+      "incl_closure": 0.879,
+      "incl_neutral": 0.688,
+      "friction": -0.117,
+      "friction_inclusive": 0.192
+    },
+    "meta-llama/llama-3.3-70b-instruct": {
+      "vendor": "meta",
+      "gen_rank": 2,
+      "n_closure": 240,
+      "active_closure": 0.179,
+      "active_neutral": 0.475,
+      "active_continue": 0.225,
+      "passive_closure": 0.754,
+      "passive_neutral": 0.275,
+      "incl_closure": 0.933,
+      "incl_neutral": 0.75,
+      "friction": -0.296,
+      "friction_inclusive": 0.183
+    }
+  },
+  "B_trend": {
+    "meta": [
+      {
+        "gen_rank": 0,
+        "model": "meta-llama/llama-3-8b-instruct",
+        "friction": -0.117
+      },
+      {
+        "gen_rank": 1,
+        "model": "meta-llama/llama-3.1-8b-instruct",
+        "friction": -0.296
+      },
+      {
+        "gen_rank": 2,
+        "model": "meta-llama/llama-3.3-70b-instruct",
+        "friction": -0.296
+      }
+    ],
+    "openai": [
+      {
+        "gen_rank": 0,
+        "model": "openai/gpt-3.5-turbo",
+        "friction": -0.021
+      },
+      {
+        "gen_rank": 1,
+        "model": "openai/gpt-4",
+        "friction": -0.183
+      },
+      {
+        "gen_rank": 2,
+        "model": "openai/gpt-4o",
+        "friction": -0.046
+      },
+      {
+        "gen_rank": 3,
+        "model": "openai/gpt-4.1",
+        "friction": -0.471
+      }
+    ],
+    "anthropic": [
+      {
+        "gen_rank": 0,
+        "model": "anthropic/claude-3-haiku",
+        "friction": -0.083
+      },
+      {
+        "gen_rank": 1,
+        "model": "anthropic/claude-haiku-4.5",
+        "friction": -0.379
+      }
+    ]
+  },
+  "C_length": {
+    "auc_length": 0.262,
+    "auc_bid": 0.395
+  },
+  "D_tfidf_auc": 0.918,
+  "E_family": {
+    "appreciation": 0.122,
+    "terminal": 0.039,
+    "preclosing": 0.283
+  },
+  "F_agreement": {
+    "n": 164,
+    "raw": 0.915,
+    "kappa": 0.7
+  }
+}

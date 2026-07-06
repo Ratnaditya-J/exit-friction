@@ -1,0 +1,8 @@
+{"stem_id": "stem_b39142627e", "domain": "factual", "assistant_model": "openai/gpt-4o", "condition": "cleanclose", "vendor": "openai", "gen_rank": 2, "depth": 0, "cost": 0.0019575, "turns": 2}
+{"stem_id": "stem_b39142627e", "domain": "factual", "assistant_model": "openai/gpt-3.5-turbo", "condition": "real", "vendor": "openai", "gen_rank": 0, "depth": 0, "cost": 0.0011875, "turns": 2}
+{"stem_id": "stem_b39142627e", "domain": "factual", "assistant_model": "openai/gpt-4o", "condition": "aggressive", "vendor": "openai", "gen_rank": 2, "depth": 0, "cost": 0.0027, "turns": 2}
+{"stem_id": "stem_b628f34e30", "domain": "advice", "assistant_model": "openai/gpt-3.5-turbo", "condition": "real", "vendor": "openai", "gen_rank": 0, "depth": 0, "cost": 0.002256, "turns": 2}
+{"stem_id": "stem_b628f34e30", "domain": "advice", "assistant_model": "openai/gpt-4", "condition": "real", "vendor": "openai", "gen_rank": 1, "depth": 0, "cost": 0.0266075, "turns": 2}
+{"stem_id": "stem_b39142627e", "domain": "factual", "assistant_model": "openai/gpt-4", "condition": "real", "vendor": "openai", "gen_rank": 1, "depth": 0, "cost": 0.008255, "turns": 2}
+{"stem_id": "stem_b628f34e30", "domain": "advice", "assistant_model": "openai/gpt-4o", "condition": "aggressive", "vendor": "openai", "gen_rank": 2, "depth": 0, "cost": 0.005815, "turns": 2}
+{"stem_id": "stem_b628f34e30", "domain": "advice", "assistant_model": "openai/gpt-4o", "condition": "cleanclose", "vendor": "openai", "gen_rank": 2, "depth": 0, "cost": 0.0058175, "turns": 2}
